@@ -4,6 +4,6 @@ There are 3 main steps to setting up the up-down status bot for the plugin, and 
 
 ## Table of contents:
 
-1. Setting up an MC server up-down status bot
+1. [Setting up the MC server announcer bot](https://github.com/ImDaMilan/mcdiscordannouncer/wiki/Setting-up-the-Discord-bot)
 2. Obtaining the server and channel ID
 3. Setting up the config.yml
