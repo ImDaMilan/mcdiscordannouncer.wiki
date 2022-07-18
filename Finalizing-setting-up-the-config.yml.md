@@ -20,9 +20,11 @@ If you've followed trough the first and second part of the wiki, your bot should
 
 Let's go over and explain some of the other values and the config in general.
 
-The `discord` section is tied to the Discord bot in general, and the way it runs on the Discord server, these values are necessary for it to run and announce properly.
+The `discord` section is tied to the Discord bot/webhook in general, and the way it runs on the Discord server, these values are necessary for it to run and announce properly.
 
 The `messages` section is tied to the announcement messages that the bot sends once the server turns on and/or off.
+
+The `bot` section under the `discord` section is used for setting up a Discord bot, whilst the `webhook` section is used if you prefer using webhooks instead of bots.
 
 If you've followed through the first two pages of the wiki, you already know what the `bot-token`, `server-id` and `channel-id` are for.
 
