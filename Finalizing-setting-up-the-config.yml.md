@@ -24,7 +24,9 @@ The `discord` section is tied to the Discord bot/webhook in general, and the way
 
 The `messages` section is tied to the announcement messages that the bot sends once the server turns on and/or off.
 
-The `bot` section under the `discord` section is used for setting up a Discord bot, whilst the `webhook` section is used if you prefer using webhooks instead of bots.
+The `bot` section under the `discord` section is used for setting up a Discord bot, whilst the `webhook` section is used if you prefer using webhooks instead of bots. Both the `bot` and `webhook` have an `enabled` value, ONLY ONE SHOULD BE SET TO TRUE AT A TIME!
+
+### If you are using a Discord bot, follow trough this:
 
 If you've followed through the first two pages of the wiki, you already know what the `bot-token`, `server-id` and `channel-id` are for.
 
@@ -36,6 +38,16 @@ So, if the config file is set up with these values:
     status: 'Minecraft'
 
 Than the bot's status will be: `Playing Minecraft`.
+
+### If you are using webhooks instead of bots, follow trough this:
+
+The `url` value contains the link of your webhook, you should have this set up by now if you've read trough the webhook part of the wiki.
+
+The `username` value contains the name of your webhook, you can set this to anything you want, that will be the name of the "account" sending the announcement server up/down message.
+
+The `avatar` value contains the URL/link of the image that your webhook will have upon sending the message.
+
+### Messages
 
 The `announcement-on` and `announcement-off` tell the plugin which messages the bot will send once the server turns off/on, these can be set to anything you want, in any language you want, feel free to put whatever you want that will tell your players when your server changes it's on/off status.
 
