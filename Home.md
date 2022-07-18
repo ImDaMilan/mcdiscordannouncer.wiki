@@ -11,4 +11,4 @@ If you are using a webhook:
 
 
 Everything about the config file:
-1. [The config.yml file](https://github.com/ImDaMilan/mcdiscordannouncer/wiki/Finalizing-setting-up-the-config.yml)
+1. [The config.yml file](https://github.com/ImDaMilan/mcdiscordannouncer/wiki/The-configuration-file)
