@@ -1,7 +1,5 @@
 # Minecraft Discord Announcer Wiki
 
-There are 3 main steps to setting up the up-down status bot for the plugin, and therefore using and announcing when your server is up and down, you can find those steps bellow.
-
 ## Table of contents:
 
 If you are using a Discord bot:
