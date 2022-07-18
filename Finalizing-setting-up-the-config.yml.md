@@ -1,14 +1,22 @@
 If you've followed trough the first and second part of the wiki, your bot should already be fully functional and should run and announce properly once you run the server, but there is still more stuff that we can configure. By now, your configuration file should look a little something like this:
 
     discord:
-        bot-token: 'your-bot-token'
-        server-id: 'your-server-id'
-        channel-id: 'your-channel-id'
+      bot:
+        enabled: false
+        token: ''
+        server-id: ''
+        channel-id: ''
         activity: PLAYING
-        status: 'Minecraft'
+        status: Minecraft
+      webhook:
+        enabled: false
+        url: ''
+        username: ''
+        avatar: ''
     messages:
-        announcement-on: SERVER UP!
-        announcement-off: SERVER DOWN!
+        announcement-on: SERVER ON!
+        announcement-off: SERVER OFF!
+
 
 Let's go over and explain some of the other values and the config in general.
 
