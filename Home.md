@@ -12,4 +12,4 @@ If you are using a webhook:
 1. [Setting up a webhook for the plugin](https://github.com/ImDaMilan/mcdiscordannouncer/wiki/Setting-up-a-webhook)
 
 Everything about the config file:
-1. [The config.yml]([Fully setting up the configuration file](https://github.com/ImDaMilan/mcdiscordannouncer/wiki/Finalizing-setting-up-the-config.yml))
+1. [The config.yml file](https://github.com/ImDaMilan/mcdiscordannouncer/wiki/Finalizing-setting-up-the-config.yml)
