@@ -10,4 +10,4 @@ If you are using a Discord bot:
 3. [Fully setting up the configuration file](https://github.com/ImDaMilan/mcdiscordannouncer/wiki/Finalizing-setting-up-the-config.yml)
 
 If you are using a webhook:
-1. Setting up a webhook for the plugin
+1. [Setting up a webhook for the plugin](https://github.com/ImDaMilan/mcdiscordannouncer/wiki/Setting-up-a-webhook)
