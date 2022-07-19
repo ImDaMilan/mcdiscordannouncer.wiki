@@ -14,8 +14,20 @@ If you've followed trough the first and second part of the wiki, your bot should
         username: ''
         avatar: ''
     messages:
-        announcement-on: SERVER ON!
-        announcement-off: SERVER OFF!
+      color-on: GREEN
+      color-off: RED
+      announcement-on: SERVER ON!
+      announcement-off: SERVER OFF!
+      mention-role:
+        serverup:
+          enabled: true
+          role-id: '998951706475892746'
+        serverdown:
+          enabled: false
+          role-id: ''
+    autoupdate:
+      enabled: false
+
 
 
 Let's go over and explain some of the other values and the config in general.
