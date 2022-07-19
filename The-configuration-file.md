@@ -20,8 +20,8 @@ If you've followed trough the first and second part of the wiki, your bot should
       announcement-off: SERVER OFF!
       mention-role:
         serverup:
-          enabled: true
-          role-id: '998951706475892746'
+          enabled: false
+          role-id: ''
         serverdown:
           enabled: false
           role-id: ''
