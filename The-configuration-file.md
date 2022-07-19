@@ -36,6 +36,8 @@ The `discord` section is tied to the Discord bot/webhook in general, and the way
 
 The `messages` section is tied to the announcement messages that the bot sends once the server turns on and/or off.
 
+The `autoupdate` section has only the `enabled` value, if that value is set to "true" (without quotation marks) the plugin will automatically download any new version of the plugin upon release, if it's set to "false", it will simply inform you that there's an update available.
+
 The `bot` section under the `discord` section is used for setting up a Discord bot, whilst the `webhook` section is used if you prefer using webhooks instead of bots. Both the `bot` and `webhook` have an `enabled` value, ONLY ONE SHOULD BE SET TO TRUE AT A TIME!
 
 ### If you are using a Discord bot, follow trough this:
@@ -62,5 +64,9 @@ The `avatar` value contains the URL/link of the image that your webhook will hav
 ### Messages
 
 The `announcement-on` and `announcement-off` tell the plugin which messages the bot will send once the server turns off/on, these can be set to anything you want, in any language you want, feel free to put whatever you want that will tell your players when your server changes it's on/off status.
+
+The `color-on` and `color-off` values tell the plugin which color the announcement embed should be, the possible values are: GREEN, BLUE, RED, YELLOW, PINK and MAGENTA.
+
+The `mention-role` section is used for setting up whether you want a certain role on the server to be pinged once the server turns off or on, for this, you need to [get the role's ID.](https://www.paycord.biz/post/how-to-get-a-role-id-in-discord)
 
 ### That's it! That's everything that you need to know about setting up the plugin! After this, your bot should be fully configured and functional, and will announce changes in your server's status!
